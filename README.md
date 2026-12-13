@@ -5,6 +5,10 @@
 <p align="center"><strong>Transcribe speech with the device’s recognition service.</strong></p>
 
 <p align="center">
+  <a href="https://packagist.org/packages/surfacephp/speech"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/speech?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
   <a href="src/Speech.php">PHP API</a> ·
