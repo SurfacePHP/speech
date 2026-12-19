@@ -19,6 +19,13 @@
 
 ## Installation
 
+Linux (SDK `feat/platform-bridges`): install FFmpeg with PulseAudio input and
+whisper.cpp's `whisper-cli`. Set `SURFACE_WHISPER_MODEL` to an absolute model file.
+Ask for consent before recording: there is no system permission dialog. One session
+records up to 30 seconds and emits final text only. Call stop to transcribe early,
+abort to discard, and consume next through the end event. Audio and text are
+temporary local files; abrupt termination may leave them in the user temp folder.
+
 ```sh
 composer require surfacephp/speech
 ```
